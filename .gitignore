@@ -1,0 +1,78 @@
+# =========================
+# Airflow
+# =========================
+
+# Local DAGs data/logs/plugins (commonly mounted)
+dags/data/
+dags/__pycache__/
+dags/**/*.pyc
+dags/**/*.pyo
+dags/**/*.pyd
+
+logs/
+airflow-logs/
+*.log
+
+plugins/__pycache__/
+
+# Airflow local config / db (when running locally, not in docker)
+airflow.cfg
+airflow.db
+webserver_config.py
+unittests.cfg
+
+# Airflow state files
+.airflow/
+airflow_home/
+
+# =========================
+# Docker / Compose
+# =========================
+.env
+.env.*
+!.env.example
+
+docker-compose.override.yml
+
+# Local volumes / runtime
+**/.docker/
+**/tmp/
+tmp/
+
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+
+# Python build artifacts
+build/
+dist/
+*.egg-info/
+
+# =========================
+# OS / IDE
+# =========================
+.DS_Store
+Thumbs.db
+
+.idea/
+.vscode/
+*.iml
+
+# =========================
+# Jupyter (optional)
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# Secrets / keys (optional)
+# =========================
+*.pem
+*.key
+*.crt
